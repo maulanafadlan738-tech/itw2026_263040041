@@ -72,6 +72,64 @@
       padding: 10px;
       min-height: 150px;
     }
+
+    .container1 {
+      flex-direction: row-reverse;
+    }
+
+    .container1 .dua {
+      order: 1;
+    }
+
+    .container1 .satu {
+      order: 3;
+    }
+
+    .container1 .tiga {
+      order: 2;
+    }
+
+    .container2 {
+      width: 600px;
+    }
+
+    .container2 .satu {
+      flex-grow: 1;
+    }
+
+    .container2 .dua {
+      flex-grow: 2;
+    }
+
+    .container2 .tiga {
+      flex-grow: 3;
+    }
+
+    .container3 {
+      width: 350px;
+    }
+
+    .container3 .box {
+      width: 200px;
+    }
+
+    .container3 .dua {
+      flex-shrink: 2;
+    }
+
+    .container4 {
+      height: 300px;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .container4 .dua {
+      align-self: center;
+    }
+
+    .container4 .tiga {
+      align-self: flex-end;
+    }
   </style>
 </head>
 
