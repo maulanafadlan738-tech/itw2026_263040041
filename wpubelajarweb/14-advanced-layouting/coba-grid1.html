@@ -81,7 +81,7 @@
       font-weight: normal;
       line-height: 1.4;
     }
-
+    
     .container1 {
       /* grid-template-columns: 200px 1fr;
       grid-template-rows: 300px 1fr; */
@@ -89,12 +89,13 @@
     }
 
     .container2 {
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 15px;
     }
 
     .container3 {
       grid-template-columns: min-content 1fr max-content;
+      gap: 15px;
     }
   </style>
 </head>
@@ -105,7 +106,7 @@
   <p>Silakan buka <strong>Inspect Element (F12)</strong>, lalu klik badge <strong>"grid"</strong> pada elemen kontainer
     untuk melihat visualisasi jalurnya.</p>
 
-  <h2>1. Defining Columns & Rows (px vs fr)</h2>
+  <h2>1. Defining Columns and rows (px vs fr)</h2>
 
   <div class="container container1">
     <div class="item satu">200px</div>
